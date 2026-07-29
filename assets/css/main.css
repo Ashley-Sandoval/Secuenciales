@@ -1,0 +1,183 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4fff5;
+    color:#333;
+}
+
+header{
+    background:#2E7D32;
+    color:white;
+    text-align:center;
+    padding:30px;
+    box-shadow:0 3px 10px rgba(0,0,0,.2);
+}
+
+header h1{
+    font-size:35px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:18px;
+}
+.menu{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+    padding:20px;
+    background:#F8BBD0;
+}
+
+.menu a{
+    text-decoration:none;
+    color:white;
+    background:#2E7D32;
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.menu a:hover{
+    background:#1B5E20;
+    transform:scale(1.1);
+}
+
+.contenedor{
+    width:95%;
+    max-width:1400px;
+    margin:30px auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+    gap:25px;
+}
+
+/* ==========================
+   CARD
+========================== */
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    border-top:8px solid #2E7D32;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+}
+
+.card h2{
+    color:#2E7D32;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+/* ==========================
+   INPUTS
+========================== */
+
+label{
+    display:block;
+    margin-top:12px;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    border:2px solid #F8BBD0;
+    border-radius:8px;
+    outline:none;
+    font-size:15px;
+    transition:.3s;
+}
+
+input:focus{
+    border-color:#2E7D32;
+}
+
+/* ==========================
+   BOTÓN
+========================== */
+
+button{
+    width:100%;
+    margin-top:18px;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#2E7D32;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#43A047;
+}
+
+/* ==========================
+   RESULTADOS
+========================== */
+
+.card p{
+    margin-top:18px;
+    padding:12px;
+    background:#FCE4EC;
+    border-left:5px solid #E91E63;
+    border-radius:8px;
+    min-height:45px;
+    font-weight:bold;
+    color:#1B5E20;
+}
+
+/* ==========================
+   SCROLL
+========================== */
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    header h1{
+        font-size:28px;
+    }
+
+    .menu{
+        gap:8px;
+    }
+
+    .menu a{
+        width:40px;
+        height:40px;
+        font-size:14px;
+    }
+
+    .contenedor{
+        grid-template-columns:1fr;
+    }
+}

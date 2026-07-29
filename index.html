@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>23 Problemas Secuenciales</title>
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body>
+
+<header>
+    <h1>Problemas Secuenciales</h1>
+    <p>HTML + CSS + JavaScript</p>
+</header>
+
+<nav class="menu">
+    <a href="#ej1">1</a>
+    <a href="#ej2">2</a>
+    <a href="#ej3">3</a>
+    <a href="#ej4">4</a>
+    <a href="#ej5">5</a>
+    <a href="#ej6">6</a>
+    <a href="#ej7">7</a>
+    <a href="#ej8">8</a>
+    <a href="#ej9">9</a>
+    <a href="#ej10">10</a>
+    <a href="#ej11">11</a>
+    <a href="#ej12">12</a>
+    <a href="#ej13">13</a>
+    <a href="#ej14">14</a>
+    <a href="#ej15">15</a>
+    <a href="#ej16">16</a>
+    <a href="#ej17">17</a>
+    <a href="#ej18">18</a>
+    <a href="#ej19">19</a>
+    <a href="#ej20">20</a>
+    <a href="#ej21">21</a>
+    <a href="#ej22">22</a>
+    <a href="#ej23">23</a>
+</nav>
+
+<main class="contenedor">
+
+<!-- EJERCICIO 1 -->
+<div class="card" id="ej1">
+    <h2>1. Área de un triángulo</h2>
+
+    <label>Base</label>
+    <input type="number" id="base">
+
+    <label>Altura</label>
+    <input type="number" id="altura">
+
+    <button onclick="areaTriangulo()">Calcular</button>
+
+    <p id="r1"></p>
+</div>
+
+<!-- EJERCICIO 2 -->
+<div class="card" id="ej2">
+    <h2>2. Pesos a dólares</h2>
+
+    <label>Pesos</label>
+    <input type="number" id="pesos">
+
+    <label>Tasa del dólar</label>
+    <input type="number" id="tasa">
+
+    <button onclick="pesosDolares()">Calcular</button>
+
+    <p id="r2"></p>
+</div>
+
+<!-- EJERCICIO 3 -->
+<div class="card" id="ej3">
+    <h2>3. Calcular edad</h2>
+
+    <label>Año de nacimiento</label>
+    <input type="number" id="nacimiento">
+
+    <button onclick="edad()">Calcular</button>
+
+    <p id="r3"></p>
+</div>
+
+<!-- EJERCICIO 4 -->
+<div class="card" id="ej4">
+    <h2>4. Cobro estacionamiento</h2>
+
+    <label>Horas</label>
+    <input type="number" id="horas">
+
+    <label>Valor por hora</label>
+    <input type="number" id="valorHora">
+
+    <button onclick="estacionamiento()">Calcular</button>
+
+    <p id="r4"></p>
+</div>
+
+<!-- EJERCICIO 5 -->
+<div class="card" id="ej5">
+    <h2>5. Presupuesto pintura</h2>
+
+    <label>Metros cuadrados</label>
+    <input type="number" id="metros">
+
+    <label>Precio por m²</label>
+    <input type="number" id="precioMetro">
+
+    <button onclick="pintura()">Calcular</button>
+
+    <p id="r5"></p>
+</div>
+
+<!-- EJERCICIO 6 -->
+<div class="card" id="ej6">
+    <h2>6. Hipotenusa</h2>
+
+    <label>Cateto A</label>
+    <input type="number" id="cat1">
+
+    <label>Cateto B</label>
+    <input type="number" id="cat2">
+
+    <button onclick="hipotenusa()">Calcular</button>
+
+    <p id="r6"></p>
+</div>
+
+<!-- EJERCICIO 7 -->
+<div class="card" id="ej7">
+    <h2>7. Costo del boleto</h2>
+
+    <label>Kilómetros</label>
+    <input type="number" id="km">
+
+    <label>Precio por km</label>
+    <input type="number" id="precioKm">
+
+    <button onclick="boleto()">Calcular</button>
+
+    <p id="r7"></p>
+</div>
+
+<!-- EJERCICIO 8 -->
+<div class="card" id="ej8">
+    <h2>8. Tiempo de viaje</h2>
+
+    <label>Distancia</label>
+    <input type="number" id="distancia">
+
+    <label>Velocidad</label>
+    <input type="number" id="velocidad">
+
+    <button onclick="viaje()">Calcular</button>
+
+    <p id="r8"></p>
+</div>
+<!-- EJERCICIO 9 -->
+<div class="card" id="ej9">
+    <h2>9. Costo de llamada telefónica</h2>
+
+    <label>Minutos</label>
+    <input type="number" id="minutos">
+
+    <label>Valor por minuto</label>
+    <input type="number" id="costoMinuto">
+
+    <button onclick="llamada()">Calcular</button>
+
+    <p id="r9"></p>
+</div>
+
+<!-- EJERCICIO 10 -->
+<div class="card" id="ej10">
+    <h2>10. Pago consumo de agua</h2>
+
+    <label>Metros cúbicos</label>
+    <input type="number" id="agua">
+
+    <label>Valor por m³</label>
+    <input type="number" id="valorAgua">
+
+    <button onclick="agua()">Calcular</button>
+
+    <p id="r10"></p>
+</div>
+
+<!-- EJERCICIO 11 -->
+<div class="card" id="ej11">
+    <h2>11. Pago consumo de energía</h2>
+
+    <label>Kilowatts</label>
+    <input type="number" id="kw">
+
+    <label>Valor por KW</label>
+    <input type="number" id="valorKw">
+
+    <button onclick="energia()">Calcular</button>
+
+    <p id="r11"></p>
+</div>
+
+<!-- EJERCICIO 12 -->
+<div class="card" id="ej12">
+    <h2>12. Precio con descuento e IVA</h2>
+
+    <label>Precio</label>
+    <input type="number" id="precio">
+
+    <button onclick="descuentoIVA()">Calcular</button>
+
+    <p id="r12"></p>
+</div>
+
+<!-- EJERCICIO 13 -->
+<div class="card" id="ej13">
+    <h2>13. Ahorro anual</h2>
+
+    <label>Sueldo mensual</label>
+    <input type="number" id="sueldo">
+
+    <button onclick="ahorro()">Calcular</button>
+
+    <p id="r13"></p>
+</div>
+
+<!-- EJERCICIO 14 -->
+<div class="card" id="ej14">
+    <h2>14. Cheque para viaje</h2>
+
+    <label>Días</label>
+    <input type="number" id="dias">
+
+    <label>Hotel por día</label>
+    <input type="number" id="hotel">
+
+    <label>Alimentación por día</label>
+    <input type="number" id="comida">
+
+    <button onclick="viajeLaboral()">Calcular</button>
+
+    <p id="r14"></p>
+</div>
+
+<!-- EJERCICIO 15 -->
+<div class="card" id="ej15">
+    <h2>15. Potencia eléctrica</h2>
+
+    <label>Corriente (A)</label>
+    <input type="number" id="corriente">
+
+    <button onclick="potencia()">Calcular</button>
+
+    <p id="r15"></p>
+</div>
+
+<!-- EJERCICIO 16 -->
+<div class="card" id="ej16">
+    <h2>16. Preparación de una torta</h2>
+
+    <button onclick="torta()">Mostrar proceso</button>
+
+    <p id="r16"></p>
+</div>
+<!-- EJERCICIO 17 -->
+<div class="card" id="ej17">
+    <h2>17. Confección de una prenda</h2>
+
+    <button onclick="confeccion()">Mostrar proceso</button>
+
+    <p id="r17"></p>
+</div>
+
+<!-- EJERCICIO 18 -->
+<div class="card" id="ej18">
+    <h2>18. Preparación de un pastel</h2>
+
+    <button onclick="pastel()">Mostrar proceso</button>
+
+    <p id="r18"></p>
+</div>
+
+<!-- EJERCICIO 19 -->
+<div class="card" id="ej19">
+    <h2>19. Área de un cuadrado</h2>
+
+    <label>Lado</label>
+    <input type="number" id="lado">
+
+    <button onclick="cuadrado()">Calcular</button>
+
+    <p id="r19"></p>
+</div>
+
+<!-- EJERCICIO 20 -->
+<div class="card" id="ej20">
+    <h2>20. Promedio ponderado</h2>
+
+    <label>Nota 1 (25%)</label>
+    <input type="number" id="n1">
+
+    <label>Nota 2 (25%)</label>
+    <input type="number" id="n2">
+
+    <label>Nota 3 (50%)</label>
+    <input type="number" id="n3">
+
+    <button onclick="promedio()">Calcular</button>
+
+    <p id="r20"></p>
+</div>
+
+<!-- EJERCICIO 21 -->
+<div class="card" id="ej21">
+    <h2>21. Tiempo de vida aproximado</h2>
+
+    <label>Edad (años)</label>
+    <input type="number" id="edadVida">
+
+    <button onclick="vida()">Calcular</button>
+
+    <p id="r21"></p>
+</div>
+
+<!-- EJERCICIO 22 -->
+<div class="card" id="ej22">
+    <h2>22. Costo por gramos</h2>
+
+    <label>Gramos</label>
+    <input type="number" id="gramos">
+
+    <label>Precio por gramo</label>
+    <input type="number" id="precioGramo">
+
+    <button onclick="gramos()">Calcular</button>
+
+    <p id="r22"></p>
+</div>
+
+<!-- EJERCICIO 23 -->
+<div class="card" id="ej23">
+    <h2>23. Cobro de hospedaje</h2>
+
+    <label>Noches</label>
+    <input type="number" id="noches">
+
+    <label>Valor por noche</label>
+    <input type="number" id="valorNoche">
+
+    <button onclick="hotel()">Calcular</button>
+
+    <p id="r23"></p>
+</div>
+
+</main>
+
+<script src="./assets/js/main.js"></script>
+
+</body>
+</html>
